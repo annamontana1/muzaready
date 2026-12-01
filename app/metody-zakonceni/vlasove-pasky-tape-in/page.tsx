@@ -4,11 +4,11 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Vlasové pásky Tape-In Praha | Mùza Hair',
   description:
-    'Prémiové vlasové pásky tape-in z pravých vlasů — Standard, Luxe, Platinum. Kudrnaté pásky jako unikát na CZ trhu. Výroba na zakázku za 14 dní. Showroom Praha.',
+    'Prémiové vlasové pásky tape-in z pravých vlasů — Standard, Luxe, Platinum. Kudrnaté pásky jako unikát na CZ trhu. Výroba pásek je momentálně pozastavena. Showroom Praha.',
   openGraph: {
     title: 'Vlasové pásky Tape-In Praha | Mùza Hair',
     description:
-      'Prémiové vlasové pásky tape-in z pravých vlasů — Standard, Luxe, Platinum. Kudrnaté pásky jako unikát na CZ trhu. Výroba na zakázku za 14 dní. Showroom Praha.',
+      'Prémiové vlasové pásky tape-in z pravých vlasů — Standard, Luxe, Platinum. Kudrnaté pásky jako unikát na CZ trhu. Výroba pásek je momentálně pozastavena. Showroom Praha.',
     url: 'https://www.muzahair.cz/metody-zakonceni/vlasove-pasky-tape-in',
   },
 };
@@ -35,8 +35,8 @@ const faqs = [
     a: 'Pásky tape-in vydrží obvykle 6–10 týdnů, poté je nutné je přelepit (repositioning). Samotné vlasy lze při správné péči používat opakovaně — kvalitní pásky z kolekcí Luxe a Platinum vydrží 3–5 přelepení. Životnost závisí na péči: doporučujeme sulfátprosté šampony, vyhýbat se olejům u kořínků a spát se zapletením.',
   },
   {
-    q: 'Mohu si nechat vyrobit pásky ze svého vlastního copu?',
-    a: 'Ano, tato služba je u nás velmi oblíbená. Pokud máte vlastní culík pravých vlasů, zpracujeme ho do vlasových pásek tape-in přesně na míru — délka, gramáž a struktura odpovídají vašemu vlastnímu materiálu. Výroba trvá 14 dní od převzetí culíku. Termín a podmínky dohodněte přes showroom Praha nebo kontaktní formulář.',
+    q: 'Z jakých vlasů vlasové pásky vyrábíte?',
+    a: 'Vlasové pásky tape-in vyrábíme pouze z vlasů z našich kolekcí. Z culíků, které by si zákaznice přinesla, pásky nevyrábíme. Výroba vlasových pásek je momentálně pozastavena.',
   },
   {
     q: 'Jak se liší nebarvené a barvené vlasové pásky?',
@@ -363,16 +363,16 @@ export default function TapeInPage() {
         <div className="max-w-4xl mx-auto">
           <div className="flex items-center gap-3 mb-4" style={{ color: 'var(--accent)' }}>
             <span className="block w-8 h-px" style={{ background: 'var(--accent)' }} />
-            <span className="text-[12px] tracking-[0.2em] uppercase font-normal">Výroba na míru</span>
+            <span className="text-[12px] tracking-[0.2em] uppercase font-normal">Výroba</span>
           </div>
           <h2 className="font-cormorant text-[clamp(24px,2.5vw,34px)] font-light mb-4" style={{ color: 'var(--text-dark)' }}>
-            Výroba vlasových pásek ze zákazničina vlastního copu
+            Výroba vlasových pásek je momentálně pozastavena
           </h2>
           <p className="mb-4 leading-relaxed" style={{ color: 'var(--text-soft)' }}>
-            Máte vlastní culík pravých vlasů a chcete ho proměnit ve vlasové pásky tape-in na míru? Tato služba je u nás velmi oblíbená. Váš culík zpracujeme do pásků přesně odpovídajících vaší délce, gramáži a textuře — výroba trvá <strong style={{ color: 'var(--text-dark)' }}>14 dní</strong> od převzetí materiálu.
+            Vlasové pásky tape-in vyrábíme pouze z vlasů z našich kolekcí. Z culíků, které by si zákaznice přinesla, pásky nevyrábíme.
           </p>
           <p className="mb-10 leading-relaxed" style={{ color: 'var(--text-soft)' }}>
-            Skladové varianty pásků v dostupných délkách a strukturách odesíláme <strong style={{ color: 'var(--text-dark)' }}>ihned</strong>. Výroba pásků na zakázku (z culíku nebo ve specifické délce/barvě) trvá 14 pracovních dní.
+            Výrobu nových vlasových pásek máme teď pozastavenou. S výběrem jiného zakončení Vám rádi poradíme v showroomu nebo na WhatsAppu.
           </p>
 
           <div className="flex items-center gap-3 mb-6" style={{ color: 'var(--accent)' }}>
@@ -384,7 +384,7 @@ export default function TapeInPage() {
             {[
               {
                 title: 'Online e-shop',
-                text: 'Vyberte kolekci vlasů, zvolte zakončení Vlasové pásky, délku a strukturu. Skladové varianty ihned, zakázka 14 dní.',
+                text: 'Vyberte kolekci vlasů, délku a strukturu. Výroba vlasových pásek je momentálně pozastavena, s jiným zakončením Vám rádi poradíme.',
               },
               {
                 title: 'Showroom Praha',

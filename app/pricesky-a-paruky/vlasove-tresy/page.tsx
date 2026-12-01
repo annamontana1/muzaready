@@ -58,15 +58,15 @@ const jsonLd = {
       name: 'Jak dlouho trvá výroba vlasových tresů na zakázku?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Výroba ručně šitých vlasových tresů na zakázku trvá 14 pracovních dní od potvrzení objednávky a přijetí zálohy. Tresy vyrábíme ze zásoby vlasů z naší kolekce nebo z vašeho vlastního culíku. Při výrobě z vlastního culíku závisí výsledná gramáž na délce a hustotě dodaného materiálu.',
+        text: 'Výroba ručně šitých vlasových tresů na zakázku trvá 14 pracovních dní od potvrzení objednávky a přijetí zálohy. Tresy vyrábíme pouze z vlasů z našich kolekcí.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Mohu si nechat vyrobit vlasové tresy z vlastního copu?',
+      name: 'Z jakých vlasů vlasové tresy vyrábíte?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Ano — výroba tresů z vlastního culíku je u nás velmi oblíbená služba. Přinesete nebo zašlete svůj culík pravých vlasů, my ho ručně zašijeme do tresů přesně podle vašich požadavků. Výsledné tresy mají barvu, strukturu a délku přesně odpovídající vašim vlastním vlasům. Výroba trvá 14 dní.',
+        text: 'Vlasové tresy vyrábíme pouze z vlasů z našich kolekcí Standard, Luxe, Platinum a Baby Shades. Z culíků, které by si zákaznice přinesla, tresy nevyrábíme.',
       },
     },
     {
@@ -171,7 +171,7 @@ export default function VlasoveTresyPage() {
           Vlasové tresy (Weft)
         </h1>
         <p className="text-xl text-text-soft mb-8">
-          Ručně šité — Praha · 4 kolekce · 45–80 cm · výroba z vlastního culíku
+          Ručně šité — Praha · 4 kolekce · 45–80 cm · výroba na zakázku
         </p>
 
         {/* TL;DR */}
@@ -181,7 +181,7 @@ export default function VlasoveTresyPage() {
             <li>✂️ <strong>Ručně šité vlasové tresy</strong> (hand-tied weft) z pravých lidských vlasů</li>
             <li>📦 Balení: <strong>100 g</strong> / tram délky cca 60–70 cm · dostupné v délkách 45–80 cm</li>
             <li>🎨 4 kolekce: <strong>Standard, Luxe, Platinum, Baby Shades</strong> · nebarvené i barvené</li>
-            <li>⏱️ Výroba na zakázku: <strong>14 pracovních dní</strong> · možnost výroby z vlastního culíku</li>
+            <li>⏱️ Výroba na zakázku: <strong>14 pracovních dní</strong> · pouze z vlasů z našich kolekcí</li>
             <li>🏙️ <strong>Showroom Praha</strong> · konzultace zdarma · ceník na muzahair.cz</li>
           </ul>
         </div>
@@ -282,27 +282,6 @@ export default function VlasoveTresyPage() {
             </table>
           </div>
           <p className="text-xs text-text-soft mt-2">* Uvedená cena je za 100 g. Přesné doporučení závisí na hustotě vlastních vlasů — doporučujeme konzultaci v showroomu.</p>
-        </section>
-
-        {/* Výroba z culíku */}
-        <section className="mb-14 bg-amber-50 border border-amber-200 rounded-2xl p-8">
-          <h2 className="text-2xl font-bold text-text-dark mb-3">Výroba tresů z vlastního culíku</h2>
-          <p className="text-text-mid mb-4">
-            Máte vlastní culík pravých vlasů? Ručně ho zpracujeme do vlasových tresů přesně na míru.
-            Výsledné tresy budou mít barvu, strukturu a délku odpovídající vašim vlastním vlasům.
-          </p>
-          <ul className="space-y-2 text-text-mid text-sm mb-4">
-            <li>✂️ Culík přinesete osobně do showroomu nebo zašlete poštou</li>
-            <li>⏱️ Výroba trvá <strong>14 pracovních dní</strong></li>
-            <li>📏 Minimální délka culíku: 30 cm</li>
-            <li>💰 Záloha 50 % před zahájením výroby</li>
-          </ul>
-          <Link
-            href="/kontakt"
-            className="inline-block bg-amber-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-amber-700 transition"
-          >
-            Domluvit konzultaci →
-          </Link>
         </section>
 
         {/* FAQ */}

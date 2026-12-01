@@ -265,7 +265,7 @@ export default function ObchodniPodminkyPage() {
         {/* Čl. 9 */}
         <section id="cl9">
           <h2 className="text-xl font-semibold text-text-dark border-b border-warm-beige pb-2 mb-4">Článek 9 – Výroba na zakázku</h2>
-          <p><strong>9.1</strong> Zakázkovou výrobou se rozumí výroba vlasových produktů dle specifikace kupujícího – zejména vlasové pásky, weft, clip-in a keratin prameny vyrobené z culíku kupujícího nebo z naší zásoby dle přesného požadavku.</p>
+          <p><strong>9.1</strong> Zakázkovou výrobou se rozumí výroba vlasových produktů dle specifikace kupujícího – zejména vlasové pásky, weft, clip-in a keratin prameny vyrobené z naší zásoby dle přesného požadavku.</p>
           <p><strong>9.2 Výrobní lhůty:</strong></p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border-collapse border border-warm-beige rounded">
@@ -285,7 +285,7 @@ export default function ObchodniPodminkyPage() {
             </table>
           </div>
           <p><strong>9.3</strong> Zakázkové zboží vyrobené dle specifikace kupujícího <strong>NELZE vrátit ani vyměnit</strong> – viz čl. 6.2. Výjimkou je případ, kdy zboží trpí vadou (neodpovídá objednávce).</p>
-          <p><strong>9.4</strong> Výroba z culíku kupujícího: Kupující může přinést vlastní culík do showroomu nebo nám ho zaslat. Prodávající z culíku vyrobí požadované zakončení. Hmotnost a délka hotového výrobku závisí na kvalitě a délce dodaného culíku.</p>
+          <p><strong>9.4</strong> Zakázková výroba probíhá výhradně z vlasů z nabídky prodávajícího. Výrobu z vlasů dodaných kupujícím prodávající neprovádí.</p>
           <p><strong>9.5</strong> Záloha na zakázkovou výrobu: U zakázkové výroby je prodávající oprávněn požadovat zálohu <strong>50 % kupní ceny</strong> před zahájením výroby.</p>
         </section>
 

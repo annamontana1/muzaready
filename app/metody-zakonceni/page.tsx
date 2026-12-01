@@ -32,14 +32,14 @@ const METHODS = [
   {
     name: 'Vlasové pásky Tape-In',
     href: '/metody-zakonceni/vlasove-pasky-tape-in',
-    desc: 'Šetrná metoda sendvičového spoje. 6 kolekcí, kudrnaté pásky jako unikát na CZ trhu. Výroba ze zákazničina copu za 14 dní.',
-    points: ['Sendvičový spoj, neviditelné', 'Kudrnaté pásky k dispozici', 'Výroba ze zákazničina copu'],
+    desc: 'Šetrná metoda sendvičového spoje. 6 kolekcí, kudrnaté pásky jako unikát na CZ trhu. Výroba pásek je momentálně pozastavena.',
+    points: ['Sendvičový spoj, neviditelné', 'Pouze z vlasů z našich kolekcí', 'Výroba momentálně pozastavena'],
   },
   {
     name: 'Vlasové tresy (Weft)',
     href: '/metody-zakonceni/vlasove-tresy',
-    desc: 'Přišívají se na copánky bez chemie a tepla. Vyrábíme na zakázku z jakýchkoliv vlasů za 14 pracovních dní. Cena dle gramáže v konfigurátoru.',
-    points: ['Výroba z vašeho culíku', 'Bez chemie a tepla', 'Výroba 14 dní'],
+    desc: 'Přišívají se na copánky bez chemie a tepla. Vyrábíme na zakázku pouze z vlasů z našich kolekcí za 14 pracovních dní. Cena dle gramáže v konfigurátoru.',
+    points: ['Pouze z vlasů z našich kolekcí', 'Bez chemie a tepla', 'Výroba 14 dní'],
   },
 ];
 
