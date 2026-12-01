@@ -52,7 +52,7 @@ const steps = [
       'Standart keratin — standardní keratinové bondy, cena dle gramáže',
       'Pásky keratinu — tenké ploché pramínky, cena dle gramáže',
       'Weft (vlasové tresy) — šitý pás vlasů pro hollywoodské prodloužení, cena dle gramáže',
-      'Tapes / Nano tapes — oboustranná lepicí páska, rychlá aplikace, cena dle gramáže',
+      'Tapes / Nano tapes — výroba momentálně pozastavena',
     ],
     link: { href: '/metody-zakonceni', text: 'Přehled metod zakončení →' },
   },

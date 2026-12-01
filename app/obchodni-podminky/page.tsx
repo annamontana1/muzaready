@@ -147,7 +147,7 @@ export default function ObchodniPodminkyPage() {
           <p><strong>4.2 Dodací lhůty:</strong></p>
           <ul className="list-disc list-inside space-y-1 ml-4">
             <li>Skladové zboží: expedice do 1–3 pracovních dnů od přijetí platby</li>
-            <li>Zakázková výroba – vlasové pásky, weft, clip-in: <strong>14 pracovních dnů</strong></li>
+            <li>Zakázková výroba – weft, clip-in: <strong>14 pracovních dnů</strong></li>
             <li>Zakázková výroba – keratin prameny, micro keratin: <strong>3 pracovní dny</strong></li>
             <li>Zboží dostupné na objednávku: dle individuální dohody</li>
           </ul>
@@ -276,7 +276,7 @@ export default function ObchodniPodminkyPage() {
                 </tr>
               </thead>
               <tbody>
-                <tr><td className="border border-warm-beige px-3 py-2">Vlasové pásky (tape-in)</td><td className="border border-warm-beige px-3 py-2">14 pracovních dnů</td></tr>
+                <tr><td className="border border-warm-beige px-3 py-2">Vlasové pásky (tape-in)</td><td className="border border-warm-beige px-3 py-2">výroba momentálně pozastavena</td></tr>
                 <tr className="bg-soft-cream"><td className="border border-warm-beige px-3 py-2">Weft (Hollywood prodloužení)</td><td className="border border-warm-beige px-3 py-2">14 pracovních dnů</td></tr>
                 <tr><td className="border border-warm-beige px-3 py-2">Clip-in vlasy</td><td className="border border-warm-beige px-3 py-2">14 pracovních dnů</td></tr>
                 <tr className="bg-soft-cream"><td className="border border-warm-beige px-3 py-2">Keratin prameny</td><td className="border border-warm-beige px-3 py-2">3 pracovní dny</td></tr>

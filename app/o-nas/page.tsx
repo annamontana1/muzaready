@@ -34,7 +34,7 @@ const STEPS = [
   },
   {
     title: 'Ruční výroba v Praze',
-    text: 'Tape-in pásky a wefty vyrábíme za 14 dní, keratin prameny a micro ring za 3 dny. Skladové barvy expedujeme ihned.',
+    text: 'Wefty vyrábíme za 14 dní, keratin prameny a micro ring za 3 dny. Skladové barvy expedujeme ihned.',
   },
   {
     title: 'Pravými vlasy se zabýváme od roku 2016',

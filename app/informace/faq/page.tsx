@@ -267,7 +267,7 @@ Objednávku odešleme po připsání platby.`
     question: 'Jak dlouho trvá doručení?',
     answer: `Skladové zboží odešleme do **1–3 pracovních dnů od připsání platby**. Zásilkovna a DPD pak doručují obvykle do 1–2 pracovních dnů.
 
-Zboží vyráběné na zakázku (pásky, weft, clip-in) připravujeme **14 pracovních dnů**, keratinové prameny 3 pracovní dny.
+Zboží vyráběné na zakázku (weft, clip-in) připravujeme **14 pracovních dnů**, keratinové prameny 3 pracovní dny. Výroba vlasových pásek tape-in je momentálně pozastavena.
 
 Číslo pro sledování zásilky vám pošleme e-mailem po odeslání.`
   },
